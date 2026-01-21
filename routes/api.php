@@ -12,10 +12,11 @@ Route::middleware('auth')->get('/users', function () {
     ]);
 });
 
-Route::middleware('guest')->get('/public', function () {
+Route::get('/public', function () {
     return new JsonResponse([
         'data' => [
-            'message' => 'Hello Guest!',
+            'message' => 'Hello!',
         ],
     ]);
 });
+

@@ -64,7 +64,7 @@ class CustomAuthenticationTest extends TestCase
         ])
             ->assertStatus(200)
             ->assertJson(['data' => [
-                'message' => 'Hello Guest!',
+                'message' => 'Hello!',
             ]]);
     }
 }
